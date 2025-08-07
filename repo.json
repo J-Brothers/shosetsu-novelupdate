@@ -1,0 +1,13 @@
+{
+  "name": "NovelUpdates JS Repository",
+  "maintainer": "ConvertedByChatGPT",
+  "sources": [
+    {
+      "id": "novelupdates",
+      "name": "Novel Updates",
+      "version": "1.0.0",
+      "lang": "en",
+      "url": "./novelupdates"
+    }
+  ]
+}
